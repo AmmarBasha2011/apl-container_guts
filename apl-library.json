@@ -1,0 +1,20 @@
+{
+  "name": "container_guts",
+  "package": "container-guts",
+  "version": "1.0.0",
+  "title": "مكتبة container_guts — مكتبة container_guts للغة APL للغة APL",
+  "description": "مكتبة container_guts للغة APL. كلمات عربية للغة APL تلف حزمة container_guts.",
+  "entry": "container_guts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "container-guts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "container_guts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-container_guts"
+}
